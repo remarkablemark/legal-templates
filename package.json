@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@tailwindcss/postcss": "4.3.5",
-    "marked": "18.4.1",
+    "marked": "18.4.2",
     "mustache": "4.2.0",
     "postcss": "8.5.35",
     "react": "19.3.1",
